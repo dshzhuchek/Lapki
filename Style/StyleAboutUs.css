@@ -1,0 +1,234 @@
+@charset "utf-8";
+
+@font-face {
+font-family: "Montserrat-Regular";  
+src: url("Font/Montserrat-Regular.ttf") format("truetype"); 
+font-style: normal; 
+font-weight: normal;
+ }
+ 
+@font-face {
+font-family: "Wattauchimma";
+src: url("Font/Wattauchimma.ttf") format("truetype");
+font-style: normal; 
+font-weight: normal; 
+}
+		
+.conteiner{
+	margin-top: 100px;
+	width: 100%;
+	max-width: 936px;
+	display:flex;
+	justify-content:flex-start;
+	flex-direction: column;
+	margin-left: 854px;
+	margin-right: auto;
+}
+		
+.conteiner2{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	margin-top: 75px;
+	margin-bottom: 75px	
+}
+		
+.conteiner2text{
+    margin-left: 100px;
+	max-width: 620px;
+	width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column
+}
+		
+.conteinerheader1{
+	display: flex;
+}
+		
+.conteinerheader2{
+	display: flex;
+	margin-left: auto;
+	padding: 100px;
+}
+	
+header{
+	background-color: #B4DB96;
+	font-family: Wattauchimma;
+	font-size:36pt;
+	color: #E8F0DD;
+	height: 126px;
+	width: auto;
+	align-items: center;
+	display: flex;
+}
+		
+body{
+	padding:0;
+	margin:0;
+	font-family: Montserrat;
+	color: #A2A539;
+	background-color: #E8F0DD;
+	background-image: url('картинкиcss/пес1.png');
+	background-repeat:no-repeat;
+	background-attachment: scroll;	
+	background-position: 135px 360px;
+	background-size: 581px
+}
+		
+.p1{
+	font-family: Wattauchimma;
+	color: #A2A539;
+	font-size: 48pt;
+	margin-bottom: 32px;
+	margin-top: 20px
+}
+
+		
+.p4{
+	color: #A2A539;
+	font-size: 24pt;
+	margin-top:10px;
+	margin-bottom: 10px
+}
+		
+.p2{
+	font-family: Wattauchimma;
+	color:#FD822E;
+	font-size: 48pt;
+	text-align: center;
+	margin-top: 150px
+}
+		
+.p22{
+	color: #A2A539;
+	font-size: 32pt;
+	display: flex;
+}
+		
+.one{
+	display: flex;
+    font-family: Wattauchimma;
+    color:#FD822E;
+    font-size: 48pt;
+    margin-bottom: 0
+}
+    
+.two{
+	display: flex;
+    font-family: Wattauchimma;
+    color:#E8F0DD;
+    font-size: 36pt;
+    margin-top: 0
+}
+    
+.three{
+	display: flex;
+    font-family: Montserrat;
+    color:#A2A539;
+    font-size: 24pt;
+    margin-top: 20px;
+    max-width: 620px;
+	width: 100%
+}
+		
+		
+footer{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #E8F0DD;
+	font-size: 24pt;
+	background-color: #B4DB96;
+	height: 126px;
+}
+		
+a{
+	color:#E8F0DD;
+	text-decoration: none;
+	margin-left: 140px;	
+}
+		
+a:link{
+	color:#E8F0DD;	
+}
+		
+a:hover{
+	color:#FD822E;
+}
+		
+.link-with-image {
+    position: relative;
+    display: inline-block;
+}
+
+.link-with-image img {
+	height: 45px;
+}
+
+.link-with-image:hover img {
+    content: url('картинкиcss/домик2.png'); 
+    height: 45px; 
+}
+		
+.button {
+    background-color: #B4DB96; 
+    color: #A2A539;
+	width: 100%;
+	max-width: 1672px;
+	height: 100%;
+	max-height: 704px;
+    padding: 10px; 
+    border-radius: 25px; 
+    display: flex;
+	flex-direction: column;
+    justify-content: flex-start;
+  	align-items: flex-start;
+	margin-left: 130px;
+    margin-right: 20px;
+ }
+		
+.img-right{
+	width: 100%;
+	max-width: 1241px;
+	height: auto;
+	margin-left: -800px;
+	margin-right: -230px;
+}
+		
+iframe{
+	width: 940px;
+	height:760px;
+	border: 5px solid #FD822E;
+	border-radius: 20px;
+	margin-right: 126px;
+	margin-bottom: 150px;
+	display: flex
+}
+		
+.contactsconteiner{
+	display: flex;
+	justify-content: flex-start;
+	margin-bottom: 150px
+}
+		
+.contactsinfo{
+	margin-right: 30px;
+	margin-top: 150px;
+	margin-left: 136px
+}
+		
+.contactsconteinerin{
+	display: flex;
+	justify-content: flex-end;
+	margin: 20px
+}
+		
+p#adr{
+	color: #A2A539;
+	font-size: 32pt;
+	display: flex;
+	margin-top: 150px;
+	width: 590px
+}
+
